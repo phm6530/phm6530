@@ -1,4 +1,4 @@
-### publisher & Front End  👋
+### Front End  👋
 
 
 <!--[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=phm6530&layout=compact)](https://github.com/phm6530)-->
